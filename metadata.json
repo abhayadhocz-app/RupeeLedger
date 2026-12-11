@@ -1,0 +1,6 @@
+{
+  "name": "RupeeLedger",
+  "description": "100% offline, privacy-first personal Expense & Income Tracker for India with automatic UPI/Bank SMS parsing, accurate ledger accounting, and spending pattern analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

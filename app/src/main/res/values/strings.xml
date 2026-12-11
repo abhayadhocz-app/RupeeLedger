@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">RupeeLedger</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_transactions">Ledger</string>
+    <string name="nav_analytics">Analytics</string>
+    <string name="nav_accounts">Accounts</string>
+    <string name="true_liquid_balance">True Liquid Balance</string>
+    <string name="liquid_balance_formula">(Bank + Cash) − Credit Card Due</string>
+    <string name="bank_balance">Bank Balance</string>
+    <string name="cash_in_hand">Cash in Hand</string>
+    <string name="credit_card_due">Credit Card Due</string>
+    <string name="monthly_summary">This Month</string>
+    <string name="scan_recent_sms">Scan Recent SMS</string>
+    <string name="sms_permission_title">Automatic UPI &amp; Bank SMS Tracking</string>
+    <string name="sms_permission_rationale">RupeeLedger reads only transactional bank and UPI SMS locally on your device to log expenses and income automatically. Personal chats and OTPs are ignored, and no data ever leaves your phone.</string>
+    <string name="grant_sms_permission">Allow SMS Access</string>
+    <string name="continue_manual_mode">Stay in Manual Mode</string>
+    <string name="export_csv">Export CSV</string>
+    <string name="export_json">Export JSON</string>
+    <string name="uncategorized_review_title">Uncategorized SMS Needs Review</string>
+    <string name="test_sms_parser">Test SMS Parser</string>
+</resources>
